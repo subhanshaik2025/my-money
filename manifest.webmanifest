@@ -1,0 +1,17 @@
+{
+  "name": "My Money — Private Finance",
+  "short_name": "My Money",
+  "description": "A private, offline-first finance tracker.",
+  "start_url": "./private-finance-tracker.html",
+  "display": "standalone",
+  "background_color": "#f4f4f0",
+  "theme_color": "#10251e",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
